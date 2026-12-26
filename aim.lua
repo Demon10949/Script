@@ -139,7 +139,7 @@ local function saveConfig()
 end
 
 local ScreenGui = Instance.new("ScreenGui")
-ScreenGui.Name = "UltraAimbotMenuGui"
+ScreenGui.Name = "Aim Bot"
 ScreenGui.ResetOnSpawn = false
 ScreenGui.Parent = LocalPlayer:WaitForChild("PlayerGui")
 
