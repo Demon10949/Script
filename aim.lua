@@ -157,7 +157,7 @@ local function showLoadNotification()
     label.BackgroundTransparency = 0.05
     label.BorderSizePixel = 1
     label.BorderColor3 = Color3.fromRGB(0, 153, 255)
-    label.Text = "Ultra Aimbot loaded"
+    label.Text = "owner @sunglowez"
     label.TextColor3 = Color3.fromRGB(235, 235, 235)
     label.Font = Enum.Font.SourceSansBold
     label.TextSize = 17
@@ -229,7 +229,7 @@ end
 local Title = Instance.new("TextLabel")
 Title.Size = UDim2.new(1, -35, 0, 35)
 Title.BackgroundColor3 = Color3.fromRGB(15, 15, 15)
-Title.Text = "  SMART AIMBOT + ESP (F1)"
+Title.Text = "   Aim Bot   "
 Title.TextColor3 = Color3.fromRGB(0, 153, 255)
 Title.Font = Enum.Font.SourceSansBold
 Title.TextSize = 17
