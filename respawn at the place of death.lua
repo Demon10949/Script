@@ -1,6 +1,6 @@
 local player = game.Players.LocalPlayer
 
-local deathPosition = nil
+local deathCFrame = nil
 local respawnConnection = nil
 local deathConnection = nil
 local inputConnection = nil
@@ -32,7 +32,7 @@ local function ShowNotification()
     textLabel1.Size = UDim2.new(1, 0, 0.6, 0)
     textLabel1.Position = UDim2.new(0, 0, 0, 0)
     textLabel1.BackgroundTransparency = 1
-    textLabel1.Text = "tg avtor-- @sunglowez"
+    textLabel1.Text = "tg avtor -- @sunglowez"
     textLabel1.TextColor3 = Color3.fromRGB(255, 255, 255)
     textLabel1.TextScaled = true
     textLabel1.Font = Enum.Font.GothamBold
@@ -44,7 +44,7 @@ local function ShowNotification()
     textLabel2.Size = UDim2.new(1, 0, 0.4, 0)
     textLabel2.Position = UDim2.new(0, 0, 0.6, 0)
     textLabel2.BackgroundTransparency = 1
-    textLabel2.Text = "Press  -  to delete script"
+    textLabel2.Text = "Press  '-'  to delete script"
     textLabel2.TextColor3 = Color3.fromRGB(200, 200, 200)
     textLabel2.TextScaled = true
     textLabel2.Font = Enum.Font.Gotham
@@ -81,18 +81,18 @@ local function onDeath()
     if char then
         local rootPart = char:FindFirstChild("HumanoidRootPart")
         if rootPart then
-            deathPosition = rootPart.Position
+            deathCFrame = rootPart.CFrame
         end
     end
 end
 
 local function TeleportToDeathPosition(char)
-    if deathPosition then
+    if deathCFrame then
         local newChar = char or player.Character
         if newChar then
             local rootPart = newChar:FindFirstChild("HumanoidRootPart")
             if rootPart then
-                rootPart.CFrame = CFrame.new(deathPosition)
+                rootPart.CFrame = deathCFrame
             end
         end
     end
@@ -156,7 +156,7 @@ local function onKeyPress(input)
                 inputConnection = nil
             end
             
-            deathPosition = nil
+            deathCFrame = nil
             
             script:Destroy()
         end
